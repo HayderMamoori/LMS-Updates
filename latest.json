@@ -1,0 +1,11 @@
+{
+  "sha256": "3c0a7d86e4ceed43df1f5c64b3510cdd90ab688349c12430df9d168ebe080ac9",
+  "size": 8416469,
+  "filename": "Rummana-LMS-Setup-0.2.8-x64.exe",
+  "changelog": "# سجل التغييرات\n\n## Signed-off-by\n- HayderMamoori <haider15377@gmail.com> (37672af)\n\n\n## ميزات\n- إضافة خيار ترتيب حسب رقم الكارت مع ترتيب رقمي صحيح (513ac3b)\n- عرض جميع العناوين الوظيفية في إحصاءات الموظفين (835dc1f)\n\n",
+  "published_at": "2026-11-30T15:43:39.3645373Z",
+  "previous_versions": [],
+  "release_url": "https://github.com/HayderMamoori/LMS-Updates/releases/tag/v0.2.8",
+  "setup_url": "https://github.com/HayderMamoori/LMS-Updates/releases/download/v0.2.8/Rummana-LMS-Setup-0.2.8-x64.exe",
+  "version": "0.2.8"
+}
