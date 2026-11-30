@@ -1,5 +1,14 @@
 {
+  "version": "0.2.16",
   "previous_versions": [
+    {
+      "size": 43341849,
+      "version": "0.2.15",
+      "sha256": "384eb40a8634d1c0bfaf74157a493633aaa183f28d853b8adcbd6a4a134dc8d3",
+      "setup_url": "https://github.com/HayderMamoori/LMS-Updates/releases/download/v0.2.15/Rummana-LMS-Setup-0.2.15-x64.exe",
+      "published_at": "2026-11-30T23:39:30.4499544Z",
+      "release_url": "https://github.com/HayderMamoori/LMS-Updates/releases/tag/v0.2.15"
+    },
     {
       "version": "0.2.14",
       "sha256": "85bc7464e70667f14bcb4f54d04697d2acb1559791656a8f2075725180e06374",
@@ -41,12 +50,11 @@
       "release_url": "https://github.com/HayderMamoori/LMS-Updates/releases/tag/v0.2.8"
     }
   ],
-  "published_at": "2026-11-30T23:39:30.4499544Z",
-  "version": "0.2.15",
-  "release_url": "https://github.com/HayderMamoori/LMS-Updates/releases/tag/v0.2.15",
-  "setup_url": "https://github.com/HayderMamoori/LMS-Updates/releases/download/v0.2.15/Rummana-LMS-Setup-0.2.15-x64.exe",
-  "size": 43341849,
+  "published_at": "2026-11-30T23:59:05.7932649Z",
+  "release_url": "https://github.com/HayderMamoori/LMS-Updates/releases/tag/v0.2.16",
+  "setup_url": "https://github.com/HayderMamoori/LMS-Updates/releases/download/v0.2.16/Rummana-LMS-Setup-0.2.16-x64.exe",
+  "filename": "Rummana-LMS-Setup-0.2.16-x64.exe",
+  "sha256": "2e5afe8752bb0ab594232506e4a427ac968d4195e7f8acdea26a625a27906ec4",
   "changelog": "# سجل التغييرات\n\n## Signed-off-by\n- HayderMamoori <haider15377@gmail.com> (37672af)\n\n\n## ميزات\n- إضافة خيار ترتيب حسب رقم الكارت مع ترتيب رقمي صحيح (513ac3b)\n- عرض جميع العناوين الوظيفية في إحصاءات الموظفين (835dc1f)\n\n",
-  "filename": "Rummana-LMS-Setup-0.2.15-x64.exe",
-  "sha256": "384eb40a8634d1c0bfaf74157a493633aaa183f28d853b8adcbd6a4a134dc8d3"
+  "size": 43341715
 }
